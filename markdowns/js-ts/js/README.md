@@ -1,5 +1,5 @@
 +++
-title = "JavaScriptとは"
+title = "JavaScript とは"
 create = ""
 update = ""
 license = ""

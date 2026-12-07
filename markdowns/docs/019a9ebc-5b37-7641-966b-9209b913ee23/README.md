@@ -1,5 +1,5 @@
 +++
-title = "Scratchでプログラミング体験 2日目"
+title = "Scratch でプログラミング体験 2 日目"
 create = ""
 update = ""
 license = ""

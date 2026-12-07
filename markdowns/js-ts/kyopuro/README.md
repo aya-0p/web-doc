@@ -1,5 +1,5 @@
 +++
-title = "JavaScriptで競技プログラミング"
+title = "JavaScript で競技プログラミング"
 create = ""
 update = ""
 license = ""

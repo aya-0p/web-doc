@@ -1,5 +1,5 @@
 +++
-title = "TypeScriptとは"
+title = "TypeScript とは"
 create = ""
 update = ""
 license = ""

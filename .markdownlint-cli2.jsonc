@@ -5,7 +5,8 @@
     "line-length": false,
     "commands-show-output": false,
     "no-inline-html": false,
-    "single-h1": false
+    "single-h1": false,
+    "no-blanks-blockquote": false
   },
   "gitignore": true
 }
